@@ -56,7 +56,7 @@
 <nav class="navbar navbar-expand-lg navbar-light navbar-custom px-3">
 
     <a class="navbar-brand brand" href="{{ route('home') }}">
-        📸 PhotoBattle
+        PhotoBattle
     </a>
 
     <div class="ms-auto d-flex align-items-center gap-2">

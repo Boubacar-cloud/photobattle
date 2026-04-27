@@ -8,10 +8,10 @@
 
     <title>{{ config('app.name', 'PhotoBattle') }}</title>
 
-    <!-- 🔥 Bootstrap -->
+    <!--  Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- 🔥 Bootstrap Icons -->
+    <!--  Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 
     <!-- Fonts -->
@@ -46,7 +46,7 @@
 
 <div class="container d-flex flex-column justify-content-center align-items-center min-vh-100">
 
-    <!-- 🔥 Logo -->
+    <!--  Logo -->
     <div class="mb-4 text-center">
         <a href="/" class="text-decoration-none logo">
             <i class="bi bi-camera-fill text-primary me-2"></i>
@@ -54,7 +54,7 @@
         </a>
     </div>
 
-    <!-- 🔥 CARD -->
+    <!--  CARD -->
     <div class="auth-card w-100">
         {{ $slot }}
     </div>
@@ -63,6 +63,6 @@
 
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+$
 </body>
 </html>

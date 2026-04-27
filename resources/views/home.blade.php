@@ -99,7 +99,7 @@ body {
 
             <div class="alert alert-success text-center mt-4">
                 <i class="bi bi-check-circle-fill me-2"></i>
-                Bravo 🎉 tu as terminé tous les votes disponibles !
+                Bravo tu as terminé tous les votes disponibles !
             </div>
 
         @else
